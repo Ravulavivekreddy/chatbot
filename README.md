@@ -1,11 +1,18 @@
 🤖 Telegram ChatBot – NanBot
 
-
-
-
 NanBot is a simple and friendly Telegram bot built using Python and the python-telegram-bot library. It mimics basic chatbot behavior, responds to user messages, and supports standard Telegram bot commands.
 
-🚀 Features
+## 🚀 Quick Deployment
+
+Ready to deploy? Check out our [comprehensive deployment guide](./DEPLOYMENT.md) with step-by-step instructions for multiple platforms:
+
+- **Railway** (Recommended for beginners)
+- **Render** 
+- **Heroku**
+- **Google Cloud Platform**
+- **Docker**
+
+## 🚀 Features
 Responds to greetings and common phrases
 
 Supports commands:
@@ -35,37 +42,48 @@ nanbot/
 │
 ├── main.py             # Core bot functionality
 ├── README.md           # Project overview and documentation
-🔧 Setup Instructions
-Clone the repository
+## 🔧 Setup Instructions
 
-bash
-Copy
-Edit
-git clone https://github.com/yourusername/nanbot.git
-cd nanbot
-Install dependencies
+### Quick Start
 
-bash
-Copy
-Edit
-pip install python-telegram-bot==20.*
-Configure your bot token
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Ravulavivekreddy/chatbot.git
+   cd chatbot
+   ```
 
-Update main.py with your bot's token and username:
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-python
-Copy
-Edit
-TOKEN: Final = 'YOUR_TELEGRAM_BOT_TOKEN'
-BOT_USERNAME: Final = '@your_bot_username'
-⚠️ Warning: Keep your token private. Use .env or other secure methods for production.
+3. **Configure environment**:
+   ```bash
+   cp .env.example .env
+   # Edit .env with your bot token and username
+   ```
 
-Run the bot
+4. **Run the bot**:
+   ```bash
+   python main.py
+   ```
 
-bash
-Copy
-Edit
-python main.py
+### Getting Bot Credentials
+
+1. Message [@BotFather](https://t.me/BotFather) on Telegram
+2. Use `/newbot` command and follow instructions
+3. Save your bot token and username
+4. Update your `.env` file with the credentials
+
+⚠️ **Warning**: Keep your token private. Use `.env` file for local development and environment variables for production.
+
+### For Production Deployment
+
+See our detailed [DEPLOYMENT.md](./DEPLOYMENT.md) guide for:
+- Platform-specific instructions
+- Environment variable setup
+- Security best practices
+- Troubleshooting tips
 💬 Example Interactions
 User Says	NanBot Replies
 hello	Hi

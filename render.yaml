@@ -1,0 +1,4 @@
+version: 2
+python_version: 3.11.5
+requirements_file: requirements.txt
+python_start_file: main.py
