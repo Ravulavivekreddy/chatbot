@@ -31,4 +31,4 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for Railway, Render, Heroku, Google Cloud and
 See [SECURITY.md](SECURITY.md). Keep your bot token in `.env` only.
 
 ## License
-MIT (see [LICENSE](LICENSE)).
+GPL-3.0 (see [LICENSE](LICENSE)).
